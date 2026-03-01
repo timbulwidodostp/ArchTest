@@ -1,6 +1,8 @@
 # ArchTest
 Autoregressive conditional heteroscedasticity (ARCH) Lagrange Multiplier (LM) Test Use ArchTest With (In) R Software
 
+https://www.youtube.com/watch?v=ZUytri9ya6E
+
 Olah Data Semarang
 
 WA: +6285227746673 (085227746673)
